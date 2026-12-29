@@ -1,8 +1,7 @@
 <div align="center">
 
 <h1>
-  <a href="https://github.com/danielvaitekunas/GTA-6-PC-Save-Converter"><img src="https://raw.githubusercontent.com/danielvaitekunas/GTA-6-PC-Save-Converter/2daecd7fe2a42694fd2368da6e9fb205e7042efb/icons/ICON.svg" alt="GTA VI PC Save Converter Logo" width="200"></a>
-  
+  <a href="https://github.com/danielvaitekunas/GTA-6-PC-Save-Converter"><img src="https://raw.githubusercontent.com/danielvaitekunas/GTA-6-PC-Save-Converter/2daecd7fe2a42694fd2368da6e9fb205e7042efb/icons/ICON.svg" alt="GTA VI PC Save Converter Logo" width="200" align="absmiddle"></a>
   GTA VI PC Save Converter
 </h1>
 
