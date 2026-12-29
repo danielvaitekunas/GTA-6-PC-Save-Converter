@@ -32,9 +32,9 @@
 * **Account & Profile Patching -** Automatically update Social Club / Profile IDs (if applicable) and recalculate header and block checksums for PS5 and X|S saves.
 * **Automatic save backups -** Selected save data will be backed up before starting native PC conversion to prevent any data loss if anything goes wrong during the process.
 
-### Underneath this text, are flowcharts of how this app will convert your console/unofficial PC saves to the PC format for GTA VI:
+<h3 align="center">Underneath this text, are flowcharts of how this app will convert your console/unofficial PC saves to the PC format for GTA VI:</h3>
 
-<p style="text-align: center;"><strong>App Overview</strong></p>
+<p align="center"><strong>App Overview</strong></p>
 
 ```mermaid
 flowchart LR
@@ -45,7 +45,7 @@ flowchart LR
 ```
 
 
-<p style="text-align: center;"><strong>Proposed conversion pipeline</strong></p>
+<p align="center"><strong>Proposed conversion pipeline</strong></p>
 
 ```mermaid
 flowchart LR
@@ -60,7 +60,7 @@ flowchart LR
 ```
 
 <!-- this is where allat comes -->
-<p style="text-align: center;"><strong>Detailed App Flow</strong></p>
+<p align="center"><strong>Detailed App Flow</strong></p>
 
 <details>
   <summary><strong>Save Selection & Detection</strong></summary>
